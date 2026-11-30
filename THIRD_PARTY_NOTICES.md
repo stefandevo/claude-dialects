@@ -3826,7 +3826,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## npm:lucide-react 1.74.0
+## npm:lucide-react 1.79.0
 
 Source: https://github.com/lucide-icons/lucide
 
@@ -4010,7 +4010,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## npm:react-router 8.5.1
+## npm:react-router 8.5.3
 
 Source: https://github.com/remix-run/react-router
 
@@ -4108,7 +4108,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## npm:tailwind-merge 3.7.0
+## npm:tailwind-merge 3.7.1
 
 Source: https://github.com/dcastil/tailwind-merge
 
