@@ -1127,7 +1127,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ```
 
-## github.com/pion/dtls/v3 v3.1.5
+## github.com/pion/dtls/v3 v3.1.14
 
 Source: https://github.com/pion/dtls/v3
 
@@ -1382,6 +1382,25 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ## github.com/pion/transport/v4 v4.0.2
 
 Source: https://github.com/pion/transport/v4
+
+### LICENSE
+
+```text
+MIT License
+
+Copyright (c) 2026 The Pion community <https://pion.ly>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+```
+
+## github.com/pion/transport/v5 v5.0.0
+
+Source: https://github.com/pion/transport/v5
 
 ### LICENSE
 
@@ -1853,7 +1872,7 @@ THE SOFTWARE.
 
 ```
 
-## golang.org/x/crypto v0.57.0
+## golang.org/x/crypto v0.59.0
 
 Source: https://golang.org/x/crypto
 
@@ -1890,7 +1909,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ```
 
-## golang.org/x/net v0.60.0
+## golang.org/x/net v0.62.0
 
 Source: https://golang.org/x/net
 
@@ -1964,7 +1983,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ```
 
-## golang.org/x/sync v0.23.0
+## golang.org/x/sync v0.25.0
 
 Source: https://golang.org/x/sync
 
@@ -2038,7 +2057,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ```
 
-## golang.org/x/text v0.42.0
+## golang.org/x/text v0.44.0
 
 Source: https://golang.org/x/text
 
@@ -3826,7 +3845,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## npm:lucide-react 1.74.0
+## npm:lucide-react 1.85.0
 
 Source: https://github.com/lucide-icons/lucide
 
@@ -4010,7 +4029,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## npm:react-router 8.5.1
+## npm:react-router 8.5.3
 
 Source: https://github.com/remix-run/react-router
 
@@ -4108,7 +4127,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## npm:tailwind-merge 3.7.0
+## npm:tailwind-merge 3.7.3
 
 Source: https://github.com/dcastil/tailwind-merge
 
