@@ -3749,7 +3749,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## npm:lucide-react 1.89.0
+## npm:lucide-react 1.92.0
 
 Source: https://github.com/lucide-icons/lucide
 
@@ -3933,7 +3933,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## npm:react-router 8.5.3
+## npm:react-router 8.5.4
 
 Source: https://github.com/remix-run/react-router
 
